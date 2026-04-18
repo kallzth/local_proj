@@ -77,7 +77,8 @@ const TopBar = () => {
           zIndex: 1
         }}
       >
-        <Toolbar sx={{ justifyContent: 'space-between', minHeight: '64px !important', px: '24px !important', gap: 2 }}>
+        <Toolbar sx={{ minHeight: '64px !important', px: '24px !important' }}>
+          <Box sx={{ display: 'flex', width: '100%', maxWidth: 1400, mx: 'auto', justifyContent: 'space-between', alignItems: 'center', gap: 2 }}>
           <Box 
             sx={{ 
               display: 'flex', 
@@ -133,7 +134,8 @@ const TopBar = () => {
               />
             </Box>
           </Box>
-        </Toolbar>
+        </Box>
+      </Toolbar>
       </AppBar>
 
       {/* Notifications Menu */}

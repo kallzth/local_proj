@@ -22,7 +22,9 @@ const AppLayout = ({ children }) => {
       >
         <TopBar />
         <Box sx={{ px: 3, pb: 3, flexGrow: 1, overflowY: 'auto', overflowX: 'hidden' }}>
-          {children || <Outlet />}
+          <Box sx={{ maxWidth: 1400, mx: 'auto', width: '100%' }}>
+            {children || <Outlet />}
+          </Box>
         </Box>
       </Box>
     </Box>
