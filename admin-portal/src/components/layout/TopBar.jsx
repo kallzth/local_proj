@@ -78,7 +78,7 @@ const TopBar = () => {
         }}
       >
         <Toolbar sx={{ minHeight: '64px !important', px: '24px !important' }}>
-          <Box sx={{ display: 'flex', width: '100%', maxWidth: 1400, mx: 'auto', justifyContent: 'space-between', alignItems: 'center', gap: 2 }}>
+          <Box sx={{ display: 'flex', width: '100%', justifyContent: 'space-between', alignItems: 'center', gap: 2 }}>
           <Box 
             sx={{ 
               display: 'flex', 
