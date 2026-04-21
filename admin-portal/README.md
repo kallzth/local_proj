@@ -1,16 +1,58 @@
-# React + Vite
+# Admin Dashboard Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the frontend application for the project's administrative interface. It is built using **React**, **Vite**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠 Prerequisites
 
-## React Compiler
+Before proceeding, ensure you have the following installed on your local machine:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Node.js** (v18.0.0 or higher)
+- **npm** (comes bundled with Node.js)
+- **Git**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Installation & Setup
+
+Follow these steps to clone the repository and configure your development environment.
+
+### 1. Clone the Repository
+
+Open your terminal and run the following command to clone the project:
+
+```bash
+git clone [https://github.com/kallzth/local_proj.git](https://github.com/kallzth/local_proj.git)
+
+2. Navigate to the Project Directory
+Enter the root folder of the repository, then navigate specifically to the admin-portal directory:
+
+### Bash
+cd local_proj/admin-portal
+3. Install Dependencies
+Install the required packages listed in the package.json file:
+
+### Bash
+npm install
+4. Configure Environment Variables
+Locate the .env file template (if provided) and ensure your local environment variables are correctly set for API communication.
+
+💻 Running the Application
+Development Mode
+To start the local development server with Hot Module Replacement (HMR), execute:
+
+### Bash
+npm run dev
+Once the server starts, you can view the dashboard by navigating to the URL provided in your terminal (typically http://localhost:5173).
+
+Building for Production
+To create an optimized production build in the dist folder, use:
+
+### Bash
+npm run build
+📂 Project Structure Note
+Source Files: All core logic and UI components are located in the src directory.
+
+Assets: Static assets are stored in the public folder.
+```
